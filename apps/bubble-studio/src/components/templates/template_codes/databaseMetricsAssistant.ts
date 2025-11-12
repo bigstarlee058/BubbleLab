@@ -1,4 +1,4 @@
-// Template for Database Metrics Assistant (Postgres, Email)
+// Template for Chat With Your Database (Postgres, Email)
 // This template reads the database schema, answers user queries about metrics,
 // and sends a beautifully formatted HTML report via email
 
@@ -26,7 +26,7 @@ export interface CustomCronPayload extends CronEvent {
   reportTitle?: string;
 }
 
-export class DatabaseMetricsAssistantFlow extends BubbleFlow<'schedule/cron'> {
+export class ChatWithYourDatabaseFlow extends BubbleFlow<'schedule/cron'> {
   readonly cronSchedule = '0 15 * * *';
 
   async handle(payload: CustomCronPayload): Promise<Output> {
